@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-labelledby="title desc">
+  <title id="title">Install the Janitor skill folder</title>
+  <desc id="desc">Open your home folder, then .agents, skills, and janitor. SKILL.md must be directly inside janitor.</desc>
+  <rect x="1" y="1" width="638" height="268" rx="20" fill="#10233c" stroke="#365475" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="42" fill="#9bdcd1" font-size="16" font-weight="700" letter-spacing="2">01 / INSTALL · ILLUSTRATION</text>
+    <text x="28" y="82" fill="#ffffff" font-size="29" font-weight="700">Put the folder in the right place.</text>
+    <rect x="28" y="103" width="584" height="136" rx="12" fill="#1b3553"/>
+    <path d="M60 151v20h23m13 11v20h23" fill="none" stroke="#9bdcd1" stroke-width="2"/>
+    <text x="50" y="140" fill="#ffffff" font-family="ui-monospace, monospace" font-size="21">%USERPROFILE%</text>
+    <text x="94" y="176" fill="#ffffff" font-family="ui-monospace, monospace" font-size="21">.agents\skills\janitor</text>
+    <text x="130" y="208" fill="#baffec" font-family="ui-monospace, monospace" font-size="21" font-weight="700">SKILL.md</text>
+  </g>
+</svg>

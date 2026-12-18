@@ -1,0 +1,5 @@
+# Janitor: Windows task storage and delivery
+
+For every Windows task that writes, tests, packages or delegates work, load $janitor before creating temporary files and run its finish/cancel checklist before calling the work done. Also load it whenever the user asks Janitor to check a disk or clean up. Do not start a separate agent to watch storage. If Janitor or local access is unavailable, do not run unbounded writes: report the blocker, work read-only if useful, and avoid accumulating files.
+
+One lead records shared reservations, owners and paths; use at most 512 MiB combined C: temporary usage per task and preserve 20 GiB free. Serialise any disk-heavy work that cannot share a reservation. Do not duplicate entire installs or move files to another drive without approval. Leave original assets, deliverables, quality, verification coverage, live installs and recoverability intact. Automatic closeout covers exact verified task-owned disposable scratch only; ambiguous or pre-existing deletion requires approval. Report actual free space before/after and remaining scratch. Never use this workflow to authorize a general drive cleanup.

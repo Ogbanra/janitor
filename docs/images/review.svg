@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">Read the folder review before deleting</title>
+  <desc id="desc">Verified disposable scratch files are candidates. Keep source, saves, backups and anything uncertain.</desc>
+  <rect x="1" y="1" width="638" height="278" rx="20" fill="#10233c" stroke="#365475" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="42" fill="#9bdcd1" font-size="16" font-weight="700" letter-spacing="2">03 / REVIEW · ILLUSTRATION</text>
+    <text x="28" y="82" fill="#ffffff" font-size="29" font-weight="700">Decide from the exact file list.</text>
+    <rect x="28" y="104" width="584" height="62" rx="12" fill="#1b3553"/>
+    <rect x="28" y="176" width="584" height="62" rx="12" fill="#1b3553"/>
+    <text x="48" y="144" fill="#baffec" font-size="21" font-weight="700">Candidate</text>
+    <text x="180" y="144" fill="#ffffff" font-size="21">Verified disposable scratch only</text>
+    <text x="48" y="216" fill="#ffe0a1" font-size="21" font-weight="700">Keep</text>
+    <text x="180" y="216" fill="#ffffff" font-size="21">Source, saves, backups, uncertain files</text>
+  </g>
+</svg>
